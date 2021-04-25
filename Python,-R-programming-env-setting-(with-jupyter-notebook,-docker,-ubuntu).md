@@ -24,9 +24,9 @@ IT, 데이터분석 업계가 아닌 금융권 개발자로서 점점 개발역�
 <br><br>
 ## 5. 도커 설치 및 실행
  - (포트 바인딩을 적용한 컨테이너 생성 및 실행)
- $ docker run -it -p 8888:8888 --name _"컨테이너 이름"_ ubuntu:20.04 /bin/bash
+<br> $ docker run -it -p 8888:8888 --name _"컨테이너 이름"_ ubuntu:20.04 /bin/bash
   >> 포트 바인딩? host pc(저의 경우 맥북 에어)에서 http 방식으로 가상화 PC(ubuntu)에 접속할 때 port 설정을 하기 위함
   >> ubuntu20.04 버전이 설치되어 있지 않은 경우 위 명령어 실행 시 우분투를 다운로드하여 설치까지 해준다!
 
  - (컨테이너 실행한 상태에서 터미널 접속)
- $ docker exec -it _"컨테이너 이름"_ /bin/bash
+<br> $docker exec -it _"컨테이너 이름"_ /bin/bash
