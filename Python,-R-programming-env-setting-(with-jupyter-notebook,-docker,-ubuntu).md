@@ -16,6 +16,7 @@ IT, 데이터분석 업계가 아닌 금융권 개발자로서 점점 개발역�
 ## 3. 도커설치
  - https://www.docker.com/products/docker-desktop
   >> Apple silicon chip 인 경우, "Mac with Apple Chip" 버튼을 선택하세요.
+  >> 이외 각자 컴퓨터 환경에 알맞은 desktop 버전을 다운로드하여 설치해주세요.
 <br><br>
 ## 4. 도커?
  - https://subicura.com/2017/01/19/docker-guide-for-beginners-1.html
