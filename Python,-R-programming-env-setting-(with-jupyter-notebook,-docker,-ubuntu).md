@@ -10,18 +10,22 @@ IT, 데이터분석 업계가 아닌 금융권 개발자로서 점점 개발역�
  - 'Docker'를 활용하여 ARM64, Ubuntu20.04(LTS) 가상환경 기반의 주피터노트북(Python3, R) 개발환경 세팅
   >> ARM64? : 제 랩탑이 M1 chip 맥북이어서 ^^
 
+
 2. 개발환경
  - macbook air with M1 chip
+
 
 3. 도커설치
  - https://www.docker.com/products/docker-desktop
   >> Apple silicon chip 인 경우, "Mac with Apple Chip" 버튼을 선택하세요.
 
+
 4. 도커?
  - https://subicura.com/2017/01/19/docker-guide-for-beginners-1.html
   >> "subicura"님의 안내서를 참고하세요. 좋은 글 감사드립니다!
 
-5. 도커 실행
+
+5. 도커 설치 및 실행
  - (포트 바인딩을 적용한 컨테이너 생성 및 실행)
  $ docker run -it -p 8888:8888 --name _"컨테이너 이름"_ ubuntu:20.04 /bin/bash
   >> 포트 바인딩? host pc(저의 경우 맥북 에어)에서 http 방식으로 가상화 PC(ubuntu)에 접속할 때 port 설정을 하기 위함
