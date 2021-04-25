@@ -1,33 +1,26 @@
 # 데이터사이언스 초보의 프로그래밍 환경 세팅
 
 안녕하세요. 
-
+<br>
 IT, 데이터분석 업계가 아닌 금융권 개발자로서 점점 개발역량이 도태되어감에 따른 불안감?이 휩싸였습니다. 그래서 요새 매우 핫 하다는 데이터사이언스를 파이썬과 R을 통해 공부해보고 싶었습니다. 일반적으로 윈도우, 맥OS의 GUI환경에서 아나콘다 설치 후에 주피터노트북(jupyter notebook)을 즐기는 것으로 알고 있습니다. 그러나 무언가 Docker, Ubuntu를 통해 환경을 세팅해보고 싶은 모험심?이 생겼습니다. 
-
+<br>
 저처럼 프로그래밍 및 리눅스를 다루는 것에 미숙한 초보 개발자분들이 docker와 ubuntu를 활용했다라는 자기만족과 함께 주피터노트북 개발환경을 세팅해 보고 싶으신분들께 시행착오를 줄여들이고자 공유드립니다.
-
-
-
-
+<br><br><br><br>
 ## 1. 목적
  - 'Docker'를 활용하여 ARM64, Ubuntu20.04(LTS) 가상환경 기반의 주피터노트북(Python3, R) 개발환경 세팅
   >> ARM64? : 제 랩탑이 M1 chip 맥북이어서 ^^
-
-
+<br><br>
 ## 2. 개발환경
  - macbook air with M1 chip
-
-
+<br><br>
 ## 3. 도커설치
  - https://www.docker.com/products/docker-desktop
   >> Apple silicon chip 인 경우, "Mac with Apple Chip" 버튼을 선택하세요.
-
-
+<br><br>
 ## 4. 도커?
  - https://subicura.com/2017/01/19/docker-guide-for-beginners-1.html
   >> "subicura"님의 안내서를 참고하세요. 좋은 글 감사드립니다!
-
-
+<br><br>
 ## 5. 도커 설치 및 실행
  - (포트 바인딩을 적용한 컨테이너 생성 및 실행)
  $ docker run -it -p 8888:8888 --name _"컨테이너 이름"_ ubuntu:20.04 /bin/bash
