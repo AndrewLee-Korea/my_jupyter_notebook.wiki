@@ -37,3 +37,40 @@
 <br> $ docker ps -a
  - ((컨테이너 실행)
 <br> $ docker start “컨테이너 이름”
+<br><br>
+## 6. 우분투 환경설정
+ - (사용자 계정 추가)
+<br> $ sudo adduser (user name)
+<br> $ usermod -aG sudo (user name)
+ - (사용자 계정 로그인)
+<br> $ su (user name)
+ - (우분투 초기 환경설정)
+<br> $ apt-get update
+<br> $ apt-get install sudo
+<br> $ sudo apt-get install build-essential
+  >> * C/C++ 컴파일러와 C/C++를 위한 라이브러리, 헤더파일, make같은 유틸리티 도구 등이 포함
+<br> $ apt-get install curl
+<br> $ apt-get install libxml2-dev
+<br> $ apt-get install vim
+<br> $ apt-get install git
+
+ - (우분투 나눔폰트 설치)
+<br> $$ cd /usr/share/fonts
+<br> $$ sudo wget http://cdn.naver.com/naver/NanumFont/fontfiles/NanumFont_TTF_ALL.zip
+<br> $$ sudo unzip NanumFont_TTF_ALL.zip -d NanumFont
+<br> $$ sudo rm -f NanumFont_TTF_ALL.zip
+
+## 7. Python, Jupyter notebook 설치
+ - (Python3 설치)
+<br> $ sudo apt install python3.12
+<br> $ sudo apt install python3-pip
+<br> $ pip3 install --upgrade pip
+ - (matplotlib 설치)
+<br> $ pip3 install jupyter
+ - (jupyher notebook 실행을 위한 링크 설정)
+<br> $ vim ~/.bashrc
+  >> export PATH=$PATH:~/.local/bin
+ - (주피터 노트북 실행, 아래 로컬 호스트 주소)
+<br> $ jupyter notebook --ip 172.17.0.2 --allow root
+  >> 오류 나면 -> python3 -m notebook --ip 172.17.0.2 --allow root
+  >> http://localhost:8888
