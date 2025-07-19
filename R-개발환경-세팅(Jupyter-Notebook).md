@@ -36,6 +36,7 @@
   >> 설치에 문제가 있다면 아래를 실행
   >> sudo apt install build-essential libcurl4-gnutls-dev libxml2-dev libssl-dev
   >> sudo apt install r-cran-devtools
+
 <br> $ devtools::install_github('IRkernel/IRkernel')
   >> 중간에 enter ‘1’(all)
 <br> $ IRkernel::installspec() 
