@@ -8,13 +8,16 @@
 <br> $ sudo apt-get install -y r-cran-httr
 <br> $ sudo apt install libgit2-dev
  >> For installing ‘gert’
+
 <br> $ sudo apt-get install libxcb-xinerama0
 <br> $ sudo apt-get install libxcb-xinerama0-dev
 <br> $ export QT_DEBUG_PLUGINS=1
 <br> $ sudo apt-get install mesa-common-dev
   >> qtconsole 실행을 위해 필요…
+
 <br> $ sudo apt-get install python3-pyqt5
   >> qtconsole 실해을 위해 필요… 
+
 <br> $ sudo apt-get install python3-pyqt5.qtsvg
 <br> $ sudo apt-get install qtcreator
 <br> $ sudo apt-get install qt5-doc
