@@ -16,7 +16,7 @@
   >> qtconsole 실행을 위해 필요…
 
 <br> $ sudo apt-get install python3-pyqt5
-  >> qtconsole 실해을 위해 필요… 
+  >> qtconsole 실행을 위해 필요… 
 
 <br> $ sudo apt-get install python3-pyqt5.qtsvg
 <br> $ sudo apt-get install qtcreator
@@ -38,8 +38,10 @@
 <br> $ udo apt install build-essential libcurl4-gnutls-dev libxml2-dev libssl-dev
 <br> $ sudo apt install r-cran-devtools
 <br> <br> 
+
 <br> $ devtools::install_github('IRkernel/IRkernel')
   >> 중간에 enter ‘1’(all)
+
 <br> $ IRkernel::installspec() 
   >> ~/.local/bin 경로에 가면 jupyter-kernelspec 파일이 있다. 거기서 R을 실행해서 명령어 실행
 
