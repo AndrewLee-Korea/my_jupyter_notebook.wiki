@@ -1,1 +1,2 @@
-Docker, Ubuntu를 통해 주피터노트북 개발환경을 세팅합니다.
+# Python 개발환경 세팅(Docker, Ubuntu ARM64, Jupyter)
+
