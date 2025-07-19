@@ -1,4 +1,4 @@
-# 도커를 활용한 주피터노트북(Python, R) 개발환경 세팅<br>
+# Python 개발환경 세팅(Docker, Ubuntu ARM64, Jupyter)<br>
 
 ## 1. 목적
  - 'Docker'를 활용하여 ARM64, Ubuntu20.04(LTS) 가상환경 기반의 주피터노트북(Python3, R) 개발환경 세팅
