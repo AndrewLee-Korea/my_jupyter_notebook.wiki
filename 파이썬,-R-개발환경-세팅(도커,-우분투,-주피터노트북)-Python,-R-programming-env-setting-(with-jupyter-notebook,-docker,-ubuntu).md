@@ -29,3 +29,14 @@
  - (컨테이너 실행한 상태에서 터미널 접속)
 <br> $ docker exec -it _"컨테이너 이름"_ /bin/bash
   >> * 이후에 도커앱에서 _"컨테이너 이름"_ 컨테이너를 실행한 후에, 터미널에서 컨테이너를 접속할 때 위 명령어를 입력하시면 됩니다.
+<br> (Container ip 확인)
+  >> docker inspect dea7366f7384 | grep IPAddress
+
+<br> ((실행중인 도커가 있을때)
+  >> $ docker exec -it dragon_jupyter /bin/bash
+
+<br> ((컨테이너 목록 조회)
+  >> $ docker ps -a
+
+<br> ((컨테이너 실행)
+  >> $ docker start “컨테이너 이름”
