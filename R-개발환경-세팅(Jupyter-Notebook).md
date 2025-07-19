@@ -44,7 +44,8 @@
 
 <br> $ IRkernel::installspec() 
   >> ~/.local/bin 경로에 가면 jupyter-kernelspec 파일이 있다. 거기서 R을 실행해서 명령어 실행
-<br>
+
+
 ## 3. Jupiter notebook R 개발환경 구축
 <br> $ pip3 PyGLM
 <br> $ pip3 PySide2
