@@ -47,6 +47,7 @@
 
 
 ## 3. Jupiter notebook R 개발환경 구축
+ - (bash shell에서 실행)
 <br> $ pip3 PyGLM
 <br> $ pip3 PySide2
 <br> $ pip3 pyopengl
