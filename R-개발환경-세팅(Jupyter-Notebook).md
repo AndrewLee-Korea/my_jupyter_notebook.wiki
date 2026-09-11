@@ -48,8 +48,8 @@
 
 ## 3. Jupiter notebook R 개발환경 구축
  - (bash shell에서 실행)
-<br> $ pip3 PyGLM
-<br> $ pip3 PySide2
-<br> $ pip3 pyopengl
+<br> $ pip3 install PyGLM
+<br> $ pip3 install PySide2
+<br> $ pip3 install pyopengl
 <br> $ jupyter qtconsole --kernel=ir
 <br> $ jupyter console --kernel=ir
