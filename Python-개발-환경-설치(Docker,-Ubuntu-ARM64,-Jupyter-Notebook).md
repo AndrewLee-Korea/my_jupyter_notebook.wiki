@@ -144,9 +144,7 @@ Set up a Jupyter Notebook (Python3, R) development environment on an ARM64, Ubun
 ### 3. Installing Docker
 https://www.docker.com/products/docker-desktop
 
-If you have an Apple silicon chip, select the "Mac with Apple Chip" button.
-
-Otherwise, download and install the Docker Desktop version that matches your computer's environment.
+If you have an Apple silicon chip, select the "Download for Mac - Apple Silicon" button.
 
 ### 4. Running Linux Container
 Open the Terminal app on macOS, or install and open another terminal app such as [iTerm2](https://iterm2.com/), then enter the prompt below.
