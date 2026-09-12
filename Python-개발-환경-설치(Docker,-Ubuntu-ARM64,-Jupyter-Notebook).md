@@ -19,9 +19,7 @@
 ### 3. Docker 설치
 https://www.docker.com/products/docker-desktop
 
-Apple silicon chip 인 경우, "Mac with Apple Chip" 버튼을 선택하세요.
-
-이외 각자 컴퓨터 환경에 알맞은 desktop 버전을 다운로드하여 설치해주세요.
+Apple silicon chip 인 경우, "Download for Mac - Apple Silicon" 버튼을 선택하세요.
 
 ### 4. Docker?
 https://subicura.com/2017/01/19/docker-guide-for-beginners-1.html
@@ -99,12 +97,12 @@ $ sudo rm -f NanumFont_TTF_ALL.zip
 ### 7. Python, Jupyter notebook 설치
 (Python3 설치)
 ```
-$ sudo apt install python3.12
+$ sudo apt install python3
 $ sudo apt install python3-pip
 $ pip3 install --upgrade pip
 ```
 
-(matplotlib 설치)
+(Jupyter notebook 설치)
 ```
 $ pip3 install jupyter
 ```
@@ -210,7 +208,7 @@ $ apt-get install git
 ### 6. Installing Python and Jupyter Notebook
 (Install Python3)
 ```
-$ sudo apt install python3.12
+$ sudo apt install python3
 $ sudo apt install python3-pip
 $ pip3 install --upgrade pip
 ```
