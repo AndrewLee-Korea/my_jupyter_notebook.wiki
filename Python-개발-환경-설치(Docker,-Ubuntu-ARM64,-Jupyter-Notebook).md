@@ -25,7 +25,7 @@ Apple silicon chip 인 경우, "Mac with Apple Chip" 버튼을 선택하세요.
 
 ### 4. Docker?
 https://subicura.com/2017/01/19/docker-guide-for-beginners-1.html
-"subicura"님의 안내서를 참고하세요. 좋은 글 감사드립니다!
+"subicura"님의 안내서를 참고하세요. 좋은 글 감사드립니다.
 
 ### 5. Linux Container 실행
 (포트 바인딩을 적용한 컨테이너 생성 및 실행)
