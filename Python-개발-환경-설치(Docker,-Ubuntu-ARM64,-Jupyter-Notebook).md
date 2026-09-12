@@ -121,12 +121,12 @@ export PATH=$PATH:~/.local/bin
 
 (주피터 노트북 실행, 아래 로컬 호스트 주소)
 ```
-$ jupyter notebook --ip 172.17.0.2 --allow root
+$ jupyter notebook --ip 172.17.0.2 --allow-root
 ```
 
 오류 나면 ->
 ```
-python3 -m notebook --ip 172.17.0.2 --allow root
+python3 -m notebook --ip 172.17.0.2 --allow-root
 ```
 http://localhost:8888
 
@@ -240,12 +240,12 @@ export PATH=$PATH:~/.local/bin
 
 (Run Jupyter Notebook — use the local host address below)
 ```
-$ jupyter notebook --ip 172.17.0.2 --allow root
+$ jupyter notebook --ip 172.17.0.2 --allow-root
 ```
 
 If you get an error, try:
 ```
-python3 -m notebook --ip 172.17.0.2 --allow root
+python3 -m notebook --ip 172.17.0.2 --allow-root
 ```
 http://localhost:8888
 
