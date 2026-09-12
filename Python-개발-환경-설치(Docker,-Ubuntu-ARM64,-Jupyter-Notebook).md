@@ -11,7 +11,7 @@
 
 ### 2. 글쓴이의 설치환경
 - macbook air with M1 chip
-- Mac OS에서 Homebrew(패키지 매니저), iTerm2(터미널 앱) 등으로 개발자 멋 뿜뿜 내고 싶은 분은 "44BITS" 미디어를 참고하세요!!
+- Mac OS에서 Homebrew(패키지 매니저), iTerm2(터미널 앱) 등으로 화려하게 개발하고 싶은 분은 "44BITS" 미디어를 참고하세요.
   https://www.44bits.io/ko/post/setup-apple-silicon-m1-for-developers
   위 링크에 나오는 '도커' 설치 내용은 M1맥북에서 로제타를 활용하여 x86_64 기반의 docker를 설치하는 내용입니다.
   이와 다르게 제 글에서는 Apple silicon(ARM64) 기반의 docker 환경에서 진행하였습니다.
