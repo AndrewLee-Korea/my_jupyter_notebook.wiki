@@ -1,5 +1,3 @@
-# R 개발환경 세팅 (Jupyter Notebook) / R Development Environment Setup (Jupyter Notebook)
-
 **언어 선택 / Language**: [한국어](#한국어) | [English](#english)
 
 ---
