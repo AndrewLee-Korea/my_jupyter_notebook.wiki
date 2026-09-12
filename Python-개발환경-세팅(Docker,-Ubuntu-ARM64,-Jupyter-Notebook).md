@@ -133,9 +133,7 @@ python3 -m notebook --ip 172.17.0.2 --allow root
 http://localhost:8888
 
 ### 마치며...
-주피터 노트북에서 R 개발 환경까지 설치하실 경우 링크를 클릭하세요.
-
-[Link](https://github.com/AndrewLee-Korea/my_jupyter_notebook/wiki/R-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EC%84%B8%ED%8C%85(Jupyter-Notebook))
+주피터 노트북에서 R 개발 환경까지 설치하실 경우 [Link](https://github.com/AndrewLee-Korea/my_jupyter_notebook/wiki/R-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EC%84%B8%ED%8C%85(Jupyter-Notebook))를 클릭하세요.
 
 ---
 
@@ -250,6 +248,4 @@ python3 -m notebook --ip 172.17.0.2 --allow root
 http://localhost:8888
 
 ### Closing
-If you would also like to set up the R development environment through Jupyter Notebook, click the link below.
-
-[Link](https://github.com/AndrewLee-Korea/my_jupyter_notebook/wiki/R-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EC%84%B8%ED%8C%85(Jupyter-Notebook))
+If you would also like to set up the R development environment through Jupyter Notebook, click the [Link](https://github.com/AndrewLee-Korea/my_jupyter_notebook/wiki/R-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EC%84%B8%ED%8C%85(Jupyter-Notebook)).
