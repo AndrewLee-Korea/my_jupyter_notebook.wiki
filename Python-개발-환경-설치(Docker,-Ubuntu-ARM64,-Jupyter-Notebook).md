@@ -46,24 +46,24 @@ $ docker exec -it "컨테이너 이름" /bin/bash
 ```
 이후에 도커앱에서 "컨테이너 이름" 컨테이너를 실행한 후에, 터미널에서 컨테이너를 접속할 때 위 명령어를 입력하시면 됩니다.
 
-(Container ip 확인)
-```
-docker inspect dea7366f7384 | grep IPAddress
-```
-
-(실행중인 도커가 있을때)
-```
-$ docker exec -it dragon_jupyter /bin/bash
-```
-
 (컨테이너 목록 조회)
 ```
 $ docker ps -a
 ```
 
+(Container ip 확인)
+```
+docker inspect "컨테이너 이름 또는 ID" | grep IPAddress
+```
+
+(실행중인 도커가 있을때)
+```
+$ docker exec -it "컨테이너 이름 또는 ID" /bin/bash
+```
+
 (컨테이너 실행)
 ```
-$ docker start "컨테이너 이름"
+$ docker start "컨테이너 이름 또는 ID"
 ```
 
 ### 6. 우분투 환경설정
@@ -173,24 +173,24 @@ $ docker exec -it "container-name" /bin/bash
 ```
 After starting the container from the Docker app, use the command above in your terminal to access it.
 
-(Check the container's IP address)
-```
-docker inspect dea7366f7384 | grep IPAddress
-```
-
-(If the container is already running)
-```
-$ docker exec -it dragon_jupyter /bin/bash
-```
-
 (List all containers)
 ```
 $ docker ps -a
 ```
 
+(Check the container's IP address)
+```
+docker inspect "container-name or ID" | grep IPAddress
+```
+
+(If the container is already running)
+```
+$ docker exec -it "container-name or ID" /bin/bash
+```
+
 (Start a container)
 ```
-$ docker start "container-name"
+$ docker start "container-name or ID"
 ```
 
 ### 5. Ubuntu Environment Setup
