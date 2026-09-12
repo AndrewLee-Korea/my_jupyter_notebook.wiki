@@ -70,6 +70,10 @@ R 개발환경을 세팅하기 전에, Docker를 이용해 ARM64 기반 Ubuntu �
 
 
 ---
+<img width="426" height="272" alt="image" src="https://github.com/user-attachments/assets/cfdad420-11a1-432a-95ff-79639dad3615" />
+
+<img width="1215" height="746" alt="image" src="https://github.com/user-attachments/assets/b995af34-fa95-4d1d-975f-be41d871dd17" />
+---
 
 
 ## English
