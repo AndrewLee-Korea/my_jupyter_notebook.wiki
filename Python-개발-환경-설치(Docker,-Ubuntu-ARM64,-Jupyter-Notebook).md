@@ -34,34 +34,30 @@ $ docker run -it -p 8888:8888 --name "컨테이너 이름" ubuntu:20.04 /bin/bas
 ```
 포트 바인딩? host pc(저의 경우 맥북 에어)에서 http 방식으로 가상화 PC(ubuntu)에 접속할 때 port 설정을 하기 위함
 
-host pc(저의 경우 맥북 에어)에서 크롬 등 브라우저 실행 후에 "localhost:8888" url을 접속하면 내가 실행한 컨테이너(port:8888)에 접속하고 해당 컨테이너의 8888 port로 접속하기 위함. (물론 그 '8888'은 주피터 노트북!)
+host pc(저의 경우 맥북 에어)에서 크롬 등 브라우저 실행 후에 "localhost:8888" url을 접속하면 내가 실행한 컨테이너의 8888 port로 접속하기 위함. (물론 그 '8888'은 주피터 노트북!)
 
 ubuntu20.04 버전이 설치되어 있지 않은 경우 위 명령어 실행 시 우분투를 다운로드하여 설치까지 해준다!
 
---name 옵션을 통한 '컨테이너 이름'("컨테이너 이름")은 자유롭게 작성하세요! 옵션을 하지 않으면 임의의 이름이 부여됩니다.
+--name 옵션을 통해 "컨테이너 이름"을 지정하지 않으면 임의의 이름이 부여됩니다.
 
 (컨테이너 실행한 상태에서 터미널 접속)
 ```
-$ docker exec -it "컨테이너 이름" /bin/bash
+$ docker exec -it "컨테이너 이름 또는 ID" /bin/bash
 ```
-이후에 도커앱에서 "컨테이너 이름" 컨테이너를 실행한 후에, 터미널에서 컨테이너를 접속할 때 위 명령어를 입력하시면 됩니다.
+
+이후에 Docker에서 "컨테이너 이름" 컨테이너를 실행한 후에, 터미널에서 컨테이너를 접속할 때 위 명령어를 입력하시면 됩니다.
 
 (컨테이너 목록 조회)
 ```
 $ docker ps -a
 ```
 
-(Container ip 확인)
+(Container IP 확인)
 ```
 docker inspect "컨테이너 이름 또는 ID" | grep IPAddress
 ```
 
-(실행중인 도커가 있을때)
-```
-$ docker exec -it "컨테이너 이름 또는 ID" /bin/bash
-```
-
-(컨테이너 실행)
+(실행 중인 컨테이너가 없을 때)
 ```
 $ docker start "컨테이너 이름 또는 ID"
 ```
@@ -121,12 +117,12 @@ export PATH=$PATH:~/.local/bin
 
 (주피터 노트북 실행, 아래 로컬 호스트 주소)
 ```
-$ jupyter notebook --ip 172.17.0.2 --allow-root
+$ jupyter notebook --ip "Container IP" --allow-root
 ```
 
 오류 나면 ->
 ```
-python3 -m notebook --ip 172.17.0.2 --allow-root
+python3 -m notebook --ip "Container IP" --allow-root
 ```
 http://localhost:8888
 
@@ -161,15 +157,15 @@ $ docker run -it -p 8888:8888 --name "container-name" ubuntu:20.04 /bin/bash
 ```
 Why port binding? It maps a port on the host PC (in my case, a MacBook Air) so it can connect to the virtualized PC (Ubuntu) over HTTP.
 
-After running the container, open a browser (e.g., Chrome) on the host PC and go to "localhost:8888" — this connects to your running container (port 8888), which forwards to the same port inside the container. (And of course, that "8888" is Jupyter Notebook!)
+After running the container, open a browser (e.g., Chrome) on the host PC and go to "localhost:8888" — this connects to your running container, which forwards to the port inside the container. (And of course, that "8888" is Jupyter Notebook!)
 
 If the ubuntu:20.04 image is not already installed, running the command above will download and install it automatically.
 
-You can name the container freely using the `--name` option ("container-name"). If you omit this option, a random name will be assigne.
+If you omit the name option (`--name`), a random name will be assigned.
 
 (Access the terminal of a running container)
 ```
-$ docker exec -it "container-name" /bin/bash
+$ docker exec -it "container-name or ID" /bin/bash
 ```
 After starting the container from the Docker app, use the command above in your terminal to access it.
 
@@ -182,13 +178,7 @@ $ docker ps -a
 ```
 docker inspect "container-name or ID" | grep IPAddress
 ```
-
-(If the container is already running)
-```
-$ docker exec -it "container-name or ID" /bin/bash
-```
-
-(Start a container)
+(When the container is not running)
 ```
 $ docker start "container-name or ID"
 ```
@@ -240,12 +230,12 @@ export PATH=$PATH:~/.local/bin
 
 (Run Jupyter Notebook — use the local host address below)
 ```
-$ jupyter notebook --ip 172.17.0.2 --allow-root
+$ jupyter notebook --ip "Container IP" --allow-root
 ```
 
 If you get an error, try:
 ```
-python3 -m notebook --ip 172.17.0.2 --allow-root
+python3 -m notebook --ip "Container IP" --allow-root
 ```
 http://localhost:8888
 
