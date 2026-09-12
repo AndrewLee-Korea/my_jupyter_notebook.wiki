@@ -18,29 +18,29 @@
   위 링크에 나오는 '도커' 설치 내용은 M1맥북에서 로제타를 활용하여 x86_64 기반의 docker를 설치하는 내용입니다.
   이와 다르게 제 글에서는 Apple silicon(ARM64) 기반의 docker 환경에서 진행하였습니다.
 
-### 3. 도커설치
+### 3. Docker 설치
 https://www.docker.com/products/docker-desktop
 
 Apple silicon chip 인 경우, "Mac with Apple Chip" 버튼을 선택하세요.
 
 이외 각자 컴퓨터 환경에 알맞은 desktop 버전을 다운로드하여 설치해주세요.
 
-### 4. 도커?
+### 4. Docker?
 https://subicura.com/2017/01/19/docker-guide-for-beginners-1.html
 "subicura"님의 안내서를 참고하세요. 좋은 글 감사드립니다!
 
-### 5. 도커 설치 및 실행
+### 5. Linux Container 실행
 (포트 바인딩을 적용한 컨테이너 생성 및 실행)
 ```
 $ docker run -it -p 8888:8888 --name "컨테이너 이름" ubuntu:20.04 /bin/bash
 ```
 포트 바인딩? host pc(저의 경우 맥북 에어)에서 http 방식으로 가상화 PC(ubuntu)에 접속할 때 port 설정을 하기 위함
 
-host pc(저의 경우 맥북 에어)에서 크롬 등 브라우저 실행 후에 "localhost:8888" url을 접속하면 내가 실행한 컨테이너(port:8888)에 접속하고 해당 컨테이너의 8888 port로 접속하기 위함. (물론 그 '8888'은 주피터노트북!)
+host pc(저의 경우 맥북 에어)에서 크롬 등 브라우저 실행 후에 "localhost:8888" url을 접속하면 내가 실행한 컨테이너(port:8888)에 접속하고 해당 컨테이너의 8888 port로 접속하기 위함. (물론 그 '8888'은 주피터 노트북!)
 
 ubuntu20.04 버전이 설치되어 있지 않은 경우 위 명령어 실행 시 우분투를 다운로드하여 설치까지 해준다!
 
---name 옵션을 통한 '컨테이너 이름'("컨테이너 이름")은 자유롭게 작성하세요! 옵션을 하지 않으면 임의의 이름이 부여됩니다.(과학자 이름 랜덤 조합)
+--name 옵션을 통한 '컨테이너 이름'("컨테이너 이름")은 자유롭게 작성하세요! 옵션을 하지 않으면 임의의 이름이 부여됩니다.
 
 (컨테이너 실행한 상태에서 터미널 접속)
 ```
@@ -152,7 +152,7 @@ If you have an Apple silicon chip, select the "Mac with Apple Chip" button.
 
 Otherwise, download and install the Docker Desktop version that matches your computer's environment.
 
-### 4. Installing and Running Docker
+### 4. Running Linux Container
 (Create and run a container with port binding)
 ```
 $ docker run -it -p 8888:8888 --name "container-name" ubuntu:20.04 /bin/bash
@@ -163,7 +163,7 @@ After running the container, open a browser (e.g., Chrome) on the host PC and go
 
 If the ubuntu:20.04 image is not already installed, running the command above will download and install it automatically.
 
-You can name the container freely using the `--name` option ("container-name"). If you omit this option, a random name will be assigned (a random combination of scientist names).
+You can name the container freely using the `--name` option ("container-name"). If you omit this option, a random name will be assigne.
 
 (Access the terminal of a running container)
 ```
