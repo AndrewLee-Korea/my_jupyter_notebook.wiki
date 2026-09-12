@@ -153,6 +153,8 @@ If you have an Apple silicon chip, select the "Mac with Apple Chip" button.
 Otherwise, download and install the Docker Desktop version that matches your computer's environment.
 
 ### 4. Running Linux Container
+Open the Terminal app on macOS, or install and open another terminal app such as iTerm2, then enter the prompt below.
+
 (Create and run a container with port binding)
 ```
 $ docker run -it -p 8888:8888 --name "container-name" ubuntu:20.04 /bin/bash
