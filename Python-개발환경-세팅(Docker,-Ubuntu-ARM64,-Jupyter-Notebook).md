@@ -135,7 +135,9 @@ http://localhost:8888
 ### 마치며...
 주피터 노트북에서 R 개발 환경까지 설치하실 경우 [Link](https://github.com/AndrewLee-Korea/my_jupyter_notebook/wiki/R-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EC%84%B8%ED%8C%85(Jupyter-Notebook))를 클릭하세요.
 
+
 ---
+
 
 ## English
 
@@ -153,7 +155,7 @@ If you have an Apple silicon chip, select the "Mac with Apple Chip" button.
 Otherwise, download and install the Docker Desktop version that matches your computer's environment.
 
 ### 4. Running Linux Container
-Open the Terminal app on macOS, or install and open another terminal app such as iTerm2, then enter the prompt below.
+Open the Terminal app on macOS, or install and open another terminal app such as [iTerm2](https://iterm2.com/), then enter the prompt below.
 
 (Create and run a container with port binding)
 ```
