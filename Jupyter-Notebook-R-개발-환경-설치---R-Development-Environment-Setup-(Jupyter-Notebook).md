@@ -1,3 +1,5 @@
+> 이 페이지는 한국어와 영어 두 가지 버전으로 제공됩니다. / This page is provided in both Korean and English.
+
 **언어 선택 / Language**: [한국어](#한국어) | [English](#english)
 
 ---
