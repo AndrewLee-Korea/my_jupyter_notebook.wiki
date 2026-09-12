@@ -68,9 +68,9 @@ R 개발환경을 세팅하기 전에, Docker를 이용해 ARM64 기반 Ubuntu �
 <br> $ jupyter qtconsole --kernel=ir
 <br> $ jupyter console --kernel=ir
 
-[⬆ 맨 위로 / English 버전](#r-개발환경-세팅-jupyter-notebook--r-development-environment-setup-jupyter-notebook)
 
 ---
+
 
 ## English
 
@@ -135,5 +135,3 @@ Before setting up the R development environment, you first need to build an ARM6
 <br> $ pip3 install pyopengl
 <br> $ jupyter qtconsole --kernel=ir
 <br> $ jupyter console --kernel=ir
-
-[⬆ Back to top / 한국어 버전](#r-개발환경-세팅-jupyter-notebook--r-development-environment-setup-jupyter-notebook)
