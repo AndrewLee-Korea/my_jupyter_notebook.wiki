@@ -1,5 +1,3 @@
-# Python 개발환경 세팅 (Docker, Ubuntu ARM64, Jupyter Notebook)
-
 > 이 페이지는 한국어와 영어 두 가지 버전으로 제공됩니다. / This page is provided in both Korean and English.
 
 **[한국어](#한국어) | [English](#english)**
